@@ -1,0 +1,891 @@
+annee,reporterCode,reporterDesc,valeur,part_monde_pct,rang,pays
+2015,32,Argentina,106939208.81,5.84,6.0,Argentine
+2015,36,Australia,3948160.0,0.22,23.0,Australie
+2015,40,Austria,2551232.36,0.14,27.0,Autriche
+2015,52,Barbados,1346.0,0.0,66.0,Barbados
+2015,56,Belgium,18647734.66,1.02,14.0,Belgique
+2015,68,Bolivia (Plurinational State of),20634.17,0.0,57.0,Bolivia (Plurinational State of)
+2015,70,Bosnia Herzegovina,186052.0,0.01,40.0,Bosnia Herzegovina
+2015,72,Botswana,16.83,0.0,75.0,Botswana
+2015,96,Brunei Darussalam,66.0,0.0,73.0,Brunei Darussalam
+2015,100,Bulgaria,145293.0,0.01,43.0,Bulgarie
+2015,112,Belarus,1989000.0,0.11,29.0,Biélorussie
+2015,124,Canada,185901994.07,10.15,3.0,Canada
+2015,152,Chile,528563061.75,28.87,1.0,Chili
+2015,188,Costa Rica,20821.0,0.0,56.0,Costa Rica
+2015,191,Croatia,6780.0,0.0,61.0,Croatie
+2015,203,Czechia,425687.0,0.02,35.0,Tchéquie
+2015,208,Denmark,468633.0,0.03,33.0,Danemark
+2015,233,Estonia,106960.0,0.01,47.0,Estonie
+2015,246,Finland,3606940.0,0.2,25.0,Finlande
+2015,251,France,20469220.0,1.12,13.0,France
+2015,268,Georgia,214938.55,0.01,39.0,Géorgie
+2015,276,Germany,21482079.35,1.17,12.0,Allemagne
+2015,300,Greece,52883.0,0.0,52.0,Grèce
+2015,320,Guatemala,401.0,0.0,70.0,Guatemala
+2015,344,"China, Hong Kong SAR",11312005.13,0.62,20.0,Hong Kong
+2015,348,Hungary,50588.0,0.0,53.0,Hongrie
+2015,352,Iceland,224.0,0.0,71.0,Iceland
+2015,364,Iran,180.0,0.0,72.0,Iran
+2015,372,Ireland,61850.91,0.0,51.0,Irlande
+2015,380,Italy,11426989.44,0.62,19.0,Italie
+2015,384,Côte d'Ivoire,20.17,0.0,74.0,Côte d'Ivoire
+2015,388,Jamaica,780.0,0.0,68.0,Jamaica
+2015,392,Japan,2256.0,0.0,65.0,Japon
+2015,398,Kazakhstan,77674.0,0.0,50.0,Kazakhstan
+2015,404,Kenya,15362.64,0.0,59.0,Kenya
+2015,410,Rep. of Korea,99888.0,0.01,48.0,Corée du Sud
+2015,422,Lebanon,479.99,0.0,69.0,Lebanon
+2015,428,Latvia,4392879.85,0.24,22.0,Lettonie
+2015,440,Lithuania,3112733.0,0.17,26.0,Lituanie
+2015,442,Luxembourg,83432.0,0.0,49.0,Luxembourg
+2015,458,Malaysia,19674.0,0.0,58.0,Malaisie
+2015,484,Mexico,43226370.0,2.36,10.0,Mexique
+2015,499,Montenegro,346535.0,0.02,37.0,Montenegro
+2015,504,Morocco,49258672.74,2.69,9.0,Maroc
+2015,528,Netherlands,154383918.25,8.43,5.0,Pays-Bas
+2015,554,New Zealand,16962914.46,0.93,15.0,Nouvelle-Zélande
+2015,579,Norway,23210.95,0.0,55.0,Norvège
+2015,586,Pakistan,127847.0,0.01,45.0,Pakistan
+2015,604,Peru,97187318.79,5.31,7.0,Pérou
+2015,616,Poland,69156852.0,3.78,8.0,Pologne
+2015,620,Portugal,3915544.66,0.21,24.0,Portugal
+2015,642,Romania,1171027.0,0.06,30.0,Roumanie
+2015,643,Russian Federation,957642.0,0.05,31.0,Russie
+2015,682,Saudi Arabia,259998.03,0.01,38.0,Arabie saoudite
+2015,688,Serbia,933903.0,0.05,32.0,Serbie
+2015,699,India,1153.0,0.0,67.0,Inde
+2015,702,Singapore,384090.79,0.02,36.0,Singapour
+2015,703,Slovakia,151715.92,0.01,41.0,Slovaquie
+2015,705,Slovenia,150910.0,0.01,42.0,Slovénie
+2015,710,South Africa,21579112.58,1.18,11.0,Afrique du Sud
+2015,724,Spain,217125469.02,11.86,2.0,Espagne
+2015,752,Sweden,12184341.08,0.67,18.0,Suède
+2015,757,Switzerland,108216.51,0.01,46.0,Suisse
+2015,764,Thailand,466373.83,0.03,34.0,Thaïlande
+2015,784,United Arab Emirates,4628717.49,0.25,21.0,Émirats arabes unis
+2015,788,Tunisia,2454.0,0.0,64.0,Tunisia
+2015,792,Türkiye,7138.0,0.0,60.0,Turquie
+2015,800,Uganda,3697.0,0.0,63.0,Uganda
+2015,804,Ukraine,2487019.0,0.14,28.0,Ukraine
+2015,807,North Macedonia,143765.06,0.01,44.0,North Macedonia
+2015,818,Egypt,3787.92,0.0,62.0,Égypte
+2015,826,United Kingdom,12651533.0,0.69,17.0,Royaume-Uni
+2015,834,United Rep. of Tanzania,23983.0,0.0,54.0,United Rep. of Tanzania
+2015,842,USA,181775304.0,9.93,4.0,États-Unis
+2015,858,Uruguay,12794013.0,0.7,16.0,Uruguay
+2016,31,Azerbaijan,316.4,0.0,70.0,Azerbaijan
+2016,32,Argentina,120478237.95,5.27,7.0,Argentine
+2016,36,Australia,6331402.0,0.28,22.0,Australie
+2016,40,Austria,3811383.41,0.17,27.0,Autriche
+2016,51,Armenia,13.0,0.0,80.0,Armenia
+2016,52,Barbados,427.0,0.0,69.0,Barbados
+2016,56,Belgium,18850190.57,0.82,15.0,Belgique
+2016,68,Bolivia (Plurinational State of),30182.04,0.0,53.0,Bolivia (Plurinational State of)
+2016,70,Bosnia Herzegovina,276903.0,0.01,38.0,Bosnia Herzegovina
+2016,72,Botswana,20.0,0.0,79.0,Botswana
+2016,100,Bulgaria,74537.87,0.0,47.0,Bulgarie
+2016,112,Belarus,1906400.0,0.08,29.0,Biélorussie
+2016,124,Canada,165116762.11,7.22,6.0,Canada
+2016,144,Sri Lanka,3352.0,0.0,60.0,Sri Lanka
+2016,152,Chile,644273643.0,28.18,1.0,Chili
+2016,170,Colombia,83.0,0.0,76.0,Colombie
+2016,188,Costa Rica,18517.0,0.0,55.0,Costa Rica
+2016,191,Croatia,77809.0,0.0,46.0,Croatie
+2016,203,Czechia,668371.0,0.03,32.0,Tchéquie
+2016,208,Denmark,201688.68,0.01,41.0,Danemark
+2016,218,Ecuador,2018.0,0.0,64.0,Ecuador
+2016,233,Estonia,256162.8,0.01,39.0,Estonie
+2016,246,Finland,4598945.0,0.2,26.0,Finlande
+2016,251,France,19385042.0,0.85,14.0,France
+2016,268,Georgia,474763.53,0.02,36.0,Géorgie
+2016,276,Germany,17115402.56,0.75,17.0,Allemagne
+2016,300,Greece,57772.0,0.0,50.0,Grèce
+2016,320,Guatemala,1959.0,0.0,65.0,Guatemala
+2016,344,"China, Hong Kong SAR",26230550.36,1.15,11.0,Hong Kong
+2016,348,Hungary,244595.0,0.01,40.0,Hongrie
+2016,352,Iceland,252.0,0.0,72.0,Iceland
+2016,364,Iran,3424.0,0.0,59.0,Iran
+2016,372,Ireland,9568.07,0.0,57.0,Irlande
+2016,380,Italy,17405671.68,0.76,16.0,Italie
+2016,388,Jamaica,24.0,0.0,78.0,Jamaica
+2016,404,Kenya,11119.24,0.0,56.0,Kenya
+2016,410,Rep. of Korea,6245.0,0.0,58.0,Corée du Sud
+2016,418,Lao People's Dem. Rep.,24000.0,0.0,54.0,Lao People's Dem. Rep.
+2016,422,Lebanon,282.0,0.0,71.0,Lebanon
+2016,428,Latvia,6258808.12,0.27,23.0,Lettonie
+2016,440,Lithuania,651345.0,0.03,33.0,Lituanie
+2016,442,Luxembourg,102711.0,0.0,45.0,Luxembourg
+2016,458,Malaysia,43443.0,0.0,51.0,Malaisie
+2016,484,Mexico,62525626.0,2.74,9.0,Mexique
+2016,490,"Other Asia, nes",2142.0,0.0,63.0,Taïwan
+2016,498,Rep. of Moldova,602.0,0.0,68.0,Rep. of Moldova
+2016,499,Montenegro,113.96,0.0,75.0,Montenegro
+2016,504,Morocco,71763639.0,3.14,8.0,Maroc
+2016,528,Netherlands,214076649.28,9.36,4.0,Pays-Bas
+2016,554,New Zealand,25020859.3,1.09,12.0,Nouvelle-Zélande
+2016,579,Norway,400586.0,0.02,37.0,Norvège
+2016,586,Pakistan,178930.0,0.01,42.0,Pakistan
+2016,604,Peru,241255985.66,10.55,3.0,Pérou
+2016,616,Poland,57062865.0,2.5,10.0,Pologne
+2016,620,Portugal,9059349.11,0.4,20.0,Portugal
+2016,642,Romania,5586340.0,0.24,25.0,Roumanie
+2016,643,Russian Federation,836279.34,0.04,31.0,Russie
+2016,682,Saudi Arabia,164553.12,0.01,43.0,Arabie saoudite
+2016,688,Serbia,2009660.0,0.09,28.0,Serbie
+2016,699,India,746.0,0.0,67.0,Inde
+2016,702,Singapore,522877.21,0.02,34.0,Singapour
+2016,703,Slovakia,74195.71,0.0,48.0,Slovaquie
+2016,705,Slovenia,43079.89,0.0,52.0,Slovénie
+2016,710,South Africa,25016264.96,1.09,13.0,Afrique du Sud
+2016,724,Spain,288216618.33,12.61,2.0,Espagne
+2016,752,Sweden,11369849.94,0.5,18.0,Suède
+2016,757,Switzerland,128308.48,0.01,44.0,Suisse
+2016,762,Tajikistan,48.0,0.0,77.0,Tajikistan
+2016,764,Thailand,505376.81,0.02,35.0,Thaïlande
+2016,780,Trinidad and Tobago,121.78,0.0,74.0,Trinidad and Tobago
+2016,784,United Arab Emirates,950097.42,0.04,30.0,Émirats arabes unis
+2016,788,Tunisia,60140.0,0.0,49.0,Tunisia
+2016,792,Türkiye,3331.0,0.0,61.0,Turquie
+2016,800,Uganda,2746.0,0.0,62.0,Uganda
+2016,804,Ukraine,6943116.06,0.3,21.0,Ukraine
+2016,807,North Macedonia,1142.26,0.0,66.0,North Macedonia
+2016,818,Egypt,243.88,0.0,73.0,Égypte
+2016,826,United Kingdom,6239200.0,0.27,24.0,Royaume-Uni
+2016,842,USA,191161009.0,8.36,5.0,États-Unis
+2016,858,Uruguay,9765298.0,0.43,19.0,Uruguay
+2017,12,Algeria,91.24,0.0,72.0,Algeria
+2017,32,Argentina,99906236.47,4.15,7.0,Argentine
+2017,36,Australia,3440767.45,0.14,27.0,Australie
+2017,40,Austria,7289865.33,0.3,23.0,Autriche
+2017,48,Bahrain,8125.12,0.0,61.0,Bahreïn
+2017,52,Barbados,435.5,0.0,69.0,Barbados
+2017,56,Belgium,17913749.84,0.74,16.0,Belgique
+2017,70,Bosnia Herzegovina,548086.42,0.02,33.0,Bosnia Herzegovina
+2017,72,Botswana,23.58,0.0,75.0,Botswana
+2017,100,Bulgaria,133832.45,0.01,46.0,Bulgarie
+2017,112,Belarus,1437500.0,0.06,29.0,Biélorussie
+2017,124,Canada,161861980.85,6.72,6.0,Canada
+2017,152,Chile,490089974.0,20.36,1.0,Chili
+2017,156,China,178395.0,0.01,44.0,Chine
+2017,170,Colombia,3.68,0.0,78.0,Colombie
+2017,188,Costa Rica,3647.11,0.0,62.0,Costa Rica
+2017,191,Croatia,375135.0,0.02,38.0,Croatie
+2017,203,Czechia,707112.0,0.03,30.0,Tchéquie
+2017,208,Denmark,385000.27,0.02,37.0,Danemark
+2017,233,Estonia,355040.71,0.01,40.0,Estonie
+2017,246,Finland,584751.91,0.02,32.0,Finlande
+2017,251,France,21071847.17,0.88,15.0,France
+2017,268,Georgia,477147.66,0.02,34.0,Géorgie
+2017,276,Germany,32400737.64,1.35,12.0,Allemagne
+2017,288,Ghana,173.45,0.0,71.0,Ghana
+2017,300,Greece,45242.38,0.0,54.0,Grèce
+2017,320,Guatemala,80564.0,0.0,52.0,Guatemala
+2017,332,Haiti,52.09,0.0,74.0,Haiti
+2017,344,"China, Hong Kong SAR",30190184.03,1.25,13.0,Hong Kong
+2017,348,Hungary,83072.0,0.0,51.0,Hongrie
+2017,364,Iran,552.0,0.0,67.0,Iran
+2017,372,Ireland,38513.08,0.0,55.0,Irlande
+2017,380,Italy,17806971.82,0.74,17.0,Italie
+2017,388,Jamaica,7.82,0.0,77.0,Jamaica
+2017,392,Japan,8828.47,0.0,60.0,Japon
+2017,404,Kenya,18.19,0.0,76.0,Kenya
+2017,410,Rep. of Korea,22692.0,0.0,57.0,Corée du Sud
+2017,428,Latvia,4165425.3,0.17,25.0,Lettonie
+2017,440,Lithuania,1504941.0,0.06,28.0,Lituanie
+2017,442,Luxembourg,62529.9,0.0,53.0,Luxembourg
+2017,458,Malaysia,222760.31,0.01,43.0,Malaisie
+2017,484,Mexico,82133907.0,3.41,9.0,Mexique
+2017,498,Rep. of Moldova,837.0,0.0,65.0,Rep. of Moldova
+2017,499,Montenegro,425511.26,0.02,35.0,Montenegro
+2017,504,Morocco,99520500.8,4.13,8.0,Maroc
+2017,516,Namibia,78.67,0.0,73.0,Namibie
+2017,528,Netherlands,252468274.73,10.49,4.0,Pays-Bas
+2017,554,New Zealand,23748322.73,0.99,14.0,Nouvelle-Zélande
+2017,579,Norway,343774.18,0.01,41.0,Norvège
+2017,586,Pakistan,162852.92,0.01,45.0,Pakistan
+2017,604,Peru,361613225.87,15.02,2.0,Pérou
+2017,616,Poland,81752491.0,3.4,10.0,Pologne
+2017,620,Portugal,12950943.74,0.54,18.0,Portugal
+2017,642,Romania,7058253.36,0.29,24.0,Roumanie
+2017,643,Russian Federation,311058.38,0.01,42.0,Russie
+2017,682,Saudi Arabia,122706.7,0.01,47.0,Arabie saoudite
+2017,688,Serbia,3629126.0,0.15,26.0,Serbie
+2017,699,India,3128.41,0.0,63.0,Inde
+2017,702,Singapore,397317.2,0.02,36.0,Singapour
+2017,703,Slovakia,93603.11,0.0,49.0,Slovaquie
+2017,704,Viet Nam,741.0,0.0,66.0,Viêt Nam
+2017,705,Slovenia,95437.19,0.0,48.0,Slovénie
+2017,710,South Africa,49936269.59,2.07,11.0,Afrique du Sud
+2017,724,Spain,309181040.07,12.84,3.0,Espagne
+2017,752,Sweden,12203010.92,0.51,19.0,Suède
+2017,757,Switzerland,358311.6,0.01,39.0,Suisse
+2017,762,Tajikistan,500.0,0.0,68.0,Tajikistan
+2017,764,Thailand,706050.54,0.03,31.0,Thaïlande
+2017,784,United Arab Emirates,91367.98,0.0,50.0,Émirats arabes unis
+2017,788,Tunisia,14508.15,0.0,59.0,Tunisia
+2017,792,Türkiye,16668.0,0.0,58.0,Turquie
+2017,800,Uganda,23041.0,0.0,56.0,Uganda
+2017,804,Ukraine,8490847.93,0.35,21.0,Ukraine
+2017,807,North Macedonia,2501.3,0.0,64.0,North Macedonia
+2017,818,Egypt,347.08,0.0,70.0,Égypte
+2017,826,United Kingdom,8750470.88,0.36,20.0,Royaume-Uni
+2017,842,USA,189844167.0,7.89,5.0,États-Unis
+2017,858,Uruguay,7476539.0,0.31,22.0,Uruguay
+2018,32,Argentina,83014816.6,2.71,10.0,Argentine
+2018,36,Australia,3389213.08,0.11,28.0,Australie
+2018,40,Austria,5366152.49,0.18,25.0,Autriche
+2018,48,Bahrain,102.98,0.0,74.0,Bahreïn
+2018,52,Barbados,115.0,0.0,73.0,Barbados
+2018,56,Belgium,25452209.02,0.83,15.0,Belgique
+2018,60,Bermuda,18.31,0.0,79.0,Bermuda
+2018,68,Bolivia (Plurinational State of),16185.12,0.0,60.0,Bolivia (Plurinational State of)
+2018,70,Bosnia Herzegovina,828157.44,0.03,31.0,Bosnia Herzegovina
+2018,72,Botswana,48.66,0.0,77.0,Botswana
+2018,76,Brazil,53810.0,0.0,56.0,Brésil
+2018,100,Bulgaria,298580.13,0.01,42.0,Bulgarie
+2018,112,Belarus,4238200.0,0.14,27.0,Biélorussie
+2018,124,Canada,183181277.06,5.99,6.0,Canada
+2018,152,Chile,633599039.0,20.71,1.0,Chili
+2018,156,China,96423.0,0.0,53.0,Chine
+2018,170,Colombia,13518.36,0.0,61.0,Colombie
+2018,191,Croatia,761504.0,0.02,33.0,Croatie
+2018,203,Czechia,244327.0,0.01,47.0,Tchéquie
+2018,208,Denmark,560498.96,0.02,35.0,Danemark
+2018,233,Estonia,363806.22,0.01,39.0,Estonie
+2018,246,Finland,2331.7,0.0,68.0,Finlande
+2018,251,France,25718133.88,0.84,14.0,France
+2018,268,Georgia,445473.71,0.01,37.0,Géorgie
+2018,276,Germany,40963810.99,1.34,13.0,Allemagne
+2018,300,Greece,174801.0,0.01,48.0,Grèce
+2018,320,Guatemala,132822.0,0.0,50.0,Guatemala
+2018,328,Guyana,62.58,0.0,75.0,Guyana
+2018,344,"China, Hong Kong SAR",48647465.51,1.59,12.0,Hong Kong
+2018,348,Hungary,286224.0,0.01,45.0,Hongrie
+2018,352,Iceland,4379.12,0.0,66.0,Iceland
+2018,360,Indonesia,38465.65,0.0,58.0,Indonésie
+2018,364,Iran,290.0,0.0,72.0,Iran
+2018,372,Ireland,62778.33,0.0,55.0,Irlande
+2018,380,Italy,13135923.76,0.43,19.0,Italie
+2018,410,Rep. of Korea,44875.0,0.0,57.0,Corée du Sud
+2018,417,Kyrgyzstan,57.0,0.0,76.0,Kyrgyzstan
+2018,428,Latvia,8245364.14,0.27,20.0,Lettonie
+2018,440,Lithuania,2737109.0,0.09,29.0,Lituanie
+2018,442,Luxembourg,170664.61,0.01,49.0,Luxembourg
+2018,458,Malaysia,117226.46,0.0,51.0,Malaisie
+2018,484,Mexico,102480045.0,3.35,8.0,Mexique
+2018,490,"Other Asia, nes",13494.35,0.0,62.0,Taïwan
+2018,498,Rep. of Moldova,8534.0,0.0,64.0,Rep. of Moldova
+2018,499,Montenegro,65758.1,0.0,54.0,Montenegro
+2018,504,Morocco,125865099.64,4.11,7.0,Maroc
+2018,528,Netherlands,328681327.65,10.74,4.0,Pays-Bas
+2018,554,New Zealand,22444067.14,0.73,17.0,Nouvelle-Zélande
+2018,558,Nicaragua,2.0,0.0,80.0,Nicaragua
+2018,579,Norway,289934.81,0.01,43.0,Norvège
+2018,586,Pakistan,288107.14,0.01,44.0,Pakistan
+2018,604,Peru,546352587.51,17.85,2.0,Pérou
+2018,616,Poland,94757384.0,3.1,9.0,Pologne
+2018,620,Portugal,23690117.08,0.77,16.0,Portugal
+2018,642,Romania,6604806.8,0.22,22.0,Roumanie
+2018,643,Russian Federation,261470.98,0.01,46.0,Russie
+2018,682,Saudi Arabia,96957.34,0.0,52.0,Arabie saoudite
+2018,688,Serbia,4651251.0,0.15,26.0,Serbie
+2018,699,India,8270.65,0.0,65.0,Inde
+2018,702,Singapore,569412.96,0.02,34.0,Singapour
+2018,703,Slovakia,400524.57,0.01,38.0,Slovaquie
+2018,704,Viet Nam,1642.04,0.0,70.0,Viêt Nam
+2018,705,Slovenia,352510.58,0.01,40.0,Slovénie
+2018,710,South Africa,79811219.56,2.61,11.0,Afrique du Sud
+2018,716,Zimbabwe,815511.5,0.03,32.0,Zimbabwe
+2018,724,Spain,389856500.72,12.74,3.0,Espagne
+2018,752,Sweden,6069642.2,0.2,24.0,Suède
+2018,757,Switzerland,319997.52,0.01,41.0,Suisse
+2018,764,Thailand,536058.73,0.02,36.0,Thaïlande
+2018,780,Trinidad and Tobago,37.81,0.0,78.0,Trinidad and Tobago
+2018,784,United Arab Emirates,2033717.93,0.07,30.0,Émirats arabes unis
+2018,792,Türkiye,16407.0,0.0,59.0,Turquie
+2018,800,Uganda,2485.55,0.0,67.0,Uganda
+2018,804,Ukraine,6087700.87,0.2,23.0,Ukraine
+2018,807,North Macedonia,1511.81,0.0,71.0,North Macedonia
+2018,818,Egypt,12622.5,0.0,63.0,Égypte
+2018,826,United Kingdom,14852885.68,0.49,18.0,Royaume-Uni
+2018,834,United Rep. of Tanzania,1741.63,0.0,69.0,United Rep. of Tanzania
+2018,842,USA,211529664.0,6.91,5.0,États-Unis
+2018,858,Uruguay,7861923.0,0.26,21.0,Uruguay
+2019,32,Argentina,59558669.53,1.7,12.0,Argentine
+2019,36,Australia,5490274.52,0.16,25.0,Australie
+2019,40,Austria,4739261.55,0.14,26.0,Autriche
+2019,56,Belgium,32522006.98,0.93,14.0,Belgique
+2019,60,Bermuda,30.0,0.0,81.0,Bermuda
+2019,68,Bolivia (Plurinational State of),31393.52,0.0,62.0,Bolivia (Plurinational State of)
+2019,70,Bosnia Herzegovina,733266.58,0.02,32.0,Bosnia Herzegovina
+2019,72,Botswana,35.99,0.0,80.0,Botswana
+2019,76,Brazil,27293.0,0.0,64.0,Brésil
+2019,100,Bulgaria,643731.89,0.02,34.0,Bulgarie
+2019,112,Belarus,2818300.0,0.08,29.0,Biélorussie
+2019,124,Canada,156227864.14,4.46,7.0,Canada
+2019,144,Sri Lanka,107.62,0.0,78.0,Sri Lanka
+2019,152,Chile,551700555.11,15.75,2.0,Chili
+2019,156,China,230836.0,0.01,47.0,Chine
+2019,170,Colombia,437142.51,0.01,41.0,Colombie
+2019,188,Costa Rica,331.8,0.0,73.0,Costa Rica
+2019,191,Croatia,636171.0,0.02,35.0,Croatie
+2019,203,Czechia,546264.0,0.02,38.0,Tchéquie
+2019,208,Denmark,577194.15,0.02,37.0,Danemark
+2019,233,Estonia,1891915.32,0.05,30.0,Estonie
+2019,242,Fiji,129.61,0.0,76.0,Fiji
+2019,246,Finland,162021.77,0.0,53.0,Finlande
+2019,251,France,32188585.75,0.92,15.0,France
+2019,268,Georgia,983292.16,0.03,31.0,Géorgie
+2019,276,Germany,38509999.63,1.1,13.0,Allemagne
+2019,300,Greece,181736.69,0.01,49.0,Grèce
+2019,320,Guatemala,180771.0,0.01,50.0,Guatemala
+2019,344,"China, Hong Kong SAR",62711825.78,1.79,11.0,Hong Kong
+2019,348,Hungary,146719.0,0.0,54.0,Hongrie
+2019,352,Iceland,7049.12,0.0,70.0,Iceland
+2019,360,Indonesia,62733.48,0.0,57.0,Indonésie
+2019,372,Ireland,37621.08,0.0,60.0,Irlande
+2019,380,Italy,20029459.3,0.57,18.0,Italie
+2019,388,Jamaica,100.39,0.0,79.0,Jamaica
+2019,392,Japan,9337.81,0.0,67.0,Japon
+2019,398,Kazakhstan,123.46,0.0,77.0,Kazakhstan
+2019,404,Kenya,7062.24,0.0,69.0,Kenya
+2019,410,Rep. of Korea,74769.0,0.0,56.0,Corée du Sud
+2019,422,Lebanon,306.35,0.0,74.0,Lebanon
+2019,428,Latvia,6080426.92,0.17,24.0,Lettonie
+2019,440,Lithuania,3568299.0,0.1,28.0,Lituanie
+2019,442,Luxembourg,194685.96,0.01,48.0,Luxembourg
+2019,458,Malaysia,33858.79,0.0,61.0,Malaisie
+2019,478,Mauritania,176217.25,0.01,51.0,Mauritania
+2019,484,Mexico,154268613.0,4.4,8.0,Mexique
+2019,490,"Other Asia, nes",6018.19,0.0,71.0,Taïwan
+2019,504,Morocco,182042752.22,5.2,6.0,Maroc
+2019,512,Oman,9890.77,0.0,66.0,Oman
+2019,528,Netherlands,408727319.7,11.67,3.0,Pays-Bas
+2019,554,New Zealand,26514019.06,0.76,16.0,Nouvelle-Zélande
+2019,579,Norway,53717.12,0.0,59.0,Norvège
+2019,586,Pakistan,171947.86,0.0,52.0,Pakistan
+2019,604,Peru,820415433.15,23.42,1.0,Pérou
+2019,608,Philippines,26720.0,0.0,65.0,Philippines
+2019,616,Poland,107990499.0,3.08,9.0,Pologne
+2019,620,Portugal,24978859.96,0.71,17.0,Portugal
+2019,642,Romania,12007770.79,0.34,19.0,Roumanie
+2019,643,Russian Federation,276577.99,0.01,46.0,Russie
+2019,682,Saudi Arabia,56387.73,0.0,58.0,Arabie saoudite
+2019,688,Serbia,11036355.0,0.32,20.0,Serbie
+2019,699,India,796.0,0.0,72.0,Inde
+2019,702,Singapore,612890.37,0.02,36.0,Singapour
+2019,703,Slovakia,672478.71,0.02,33.0,Slovaquie
+2019,705,Slovenia,288732.45,0.01,45.0,Slovénie
+2019,710,South Africa,106345779.32,3.04,10.0,Afrique du Sud
+2019,716,Zimbabwe,445094.07,0.01,39.0,Zimbabwe
+2019,724,Spain,377927760.49,10.79,4.0,Espagne
+2019,752,Sweden,9407561.77,0.27,21.0,Suède
+2019,757,Switzerland,423092.29,0.01,42.0,Suisse
+2019,764,Thailand,437831.83,0.01,40.0,Thaïlande
+2019,780,Trinidad and Tobago,181.37,0.0,75.0,Trinidad and Tobago
+2019,784,United Arab Emirates,356440.45,0.01,44.0,Émirats arabes unis
+2019,788,Tunisia,23.46,0.0,82.0,Tunisia
+2019,792,Türkiye,390452.0,0.01,43.0,Turquie
+2019,804,Ukraine,9169905.0,0.26,22.0,Ukraine
+2019,807,North Macedonia,7954.66,0.0,68.0,North Macedonia
+2019,818,Egypt,30992.0,0.0,63.0,Égypte
+2019,826,United Kingdom,7575305.12,0.22,23.0,Royaume-Uni
+2019,842,USA,252072329.0,7.2,5.0,États-Unis
+2019,858,Uruguay,4342120.0,0.12,27.0,Uruguay
+2019,894,Zambia,88876.24,0.0,55.0,Zambia
+2020,31,Azerbaijan,8328.75,0.0,67.0,Azerbaijan
+2020,32,Argentina,38554735.53,0.98,13.0,Argentine
+2020,36,Australia,5991149.8,0.15,24.0,Australie
+2020,40,Austria,5187783.2,0.13,27.0,Autriche
+2020,48,Bahrain,1080.96,0.0,73.0,Bahreïn
+2020,56,Belgium,30368716.9,0.77,16.0,Belgique
+2020,70,Bosnia Herzegovina,1085562.38,0.03,35.0,Bosnia Herzegovina
+2020,72,Botswana,109.65,0.0,78.0,Botswana
+2020,76,Brazil,301517.0,0.01,46.0,Brésil
+2020,100,Bulgaria,110637.02,0.0,55.0,Bulgarie
+2020,112,Belarus,5097700.0,0.13,28.0,Biélorussie
+2020,124,Canada,135281194.56,3.43,8.0,Canada
+2020,144,Sri Lanka,4613.07,0.0,69.0,Sri Lanka
+2020,152,Chile,546872410.18,13.86,2.0,Chili
+2020,156,China,352646.0,0.01,45.0,Chine
+2020,170,Colombia,1926851.31,0.05,32.0,Colombie
+2020,191,Croatia,1023916.0,0.03,36.0,Croatie
+2020,203,Czechia,590126.0,0.01,40.0,Tchéquie
+2020,208,Denmark,544195.39,0.01,41.0,Danemark
+2020,218,Ecuador,57.0,0.0,80.0,Ecuador
+2020,233,Estonia,1724606.13,0.04,33.0,Estonie
+2020,246,Finland,1102735.41,0.03,34.0,Finlande
+2020,251,France,38713037.92,0.98,12.0,France
+2020,268,Georgia,3822602.49,0.1,29.0,Géorgie
+2020,276,Germany,37162031.83,0.94,14.0,Allemagne
+2020,300,Greece,252718.86,0.01,49.0,Grèce
+2020,320,Guatemala,153572.0,0.0,53.0,Guatemala
+2020,328,Guyana,20.34,0.0,81.0,Guyana
+2020,344,"China, Hong Kong SAR",77258213.59,1.96,11.0,Hong Kong
+2020,348,Hungary,44812.0,0.0,62.0,Hongrie
+2020,352,Iceland,364.28,0.0,76.0,Iceland
+2020,360,Indonesia,20.0,0.0,82.0,Indonésie
+2020,364,Iran,39355.0,0.0,63.0,Iran
+2020,372,Ireland,49418.25,0.0,61.0,Irlande
+2020,380,Italy,22215853.83,0.56,18.0,Italie
+2020,392,Japan,8559.75,0.0,66.0,Japon
+2020,404,Kenya,2253.34,0.0,71.0,Kenya
+2020,410,Rep. of Korea,100982.0,0.0,57.0,Corée du Sud
+2020,422,Lebanon,3445.0,0.0,70.0,Lebanon
+2020,428,Latvia,14817682.59,0.38,21.0,Lettonie
+2020,440,Lithuania,7924618.0,0.2,23.0,Lituanie
+2020,442,Luxembourg,170257.68,0.0,52.0,Luxembourg
+2020,458,Malaysia,14317.89,0.0,65.0,Malaisie
+2020,478,Mauritania,78340.58,0.0,58.0,Mauritania
+2020,484,Mexico,178703684.0,4.53,7.0,Mexique
+2020,490,"Other Asia, nes",136.14,0.0,77.0,Taïwan
+2020,499,Montenegro,153236.56,0.0,54.0,Montenegro
+2020,504,Morocco,215138543.84,5.45,6.0,Maroc
+2020,512,Oman,72067.61,0.0,59.0,Oman
+2020,516,Namibia,108515.1,0.0,56.0,Namibie
+2020,528,Netherlands,499840453.21,12.67,3.0,Pays-Bas
+2020,554,New Zealand,28583294.9,0.72,17.0,Nouvelle-Zélande
+2020,579,Norway,282749.33,0.01,47.0,Norvège
+2020,586,Pakistan,180098.63,0.0,51.0,Pakistan
+2020,604,Peru,1002975279.63,25.43,1.0,Pérou
+2020,616,Poland,126455891.0,3.21,9.0,Pologne
+2020,620,Portugal,36968240.35,0.94,15.0,Portugal
+2020,642,Romania,20926995.94,0.53,19.0,Roumanie
+2020,643,Russian Federation,403123.55,0.01,44.0,Russie
+2020,682,Saudi Arabia,5400.0,0.0,68.0,Arabie saoudite
+2020,688,Serbia,20114222.0,0.51,20.0,Serbie
+2020,699,India,732.21,0.0,75.0,Inde
+2020,702,Singapore,936576.64,0.02,37.0,Singapour
+2020,703,Slovakia,900282.14,0.02,38.0,Slovaquie
+2020,705,Slovenia,437918.17,0.01,43.0,Slovénie
+2020,710,South Africa,125513549.84,3.18,10.0,Afrique du Sud
+2020,716,Zimbabwe,2327339.1,0.06,31.0,Zimbabwe
+2020,724,Spain,432309872.72,10.96,4.0,Espagne
+2020,752,Sweden,8070848.29,0.2,22.0,Suède
+2020,757,Switzerland,262434.61,0.01,48.0,Suisse
+2020,764,Thailand,55914.2,0.0,60.0,Thaïlande
+2020,780,Trinidad and Tobago,965.92,0.0,74.0,Trinidad and Tobago
+2020,784,United Arab Emirates,225772.13,0.01,50.0,Émirats arabes unis
+2020,792,Türkiye,518674.0,0.01,42.0,Turquie
+2020,800,Uganda,99.0,0.0,79.0,Uganda
+2020,804,Ukraine,5282955.85,0.13,26.0,Ukraine
+2020,807,North Macedonia,1243.17,0.0,72.0,North Macedonia
+2020,818,Egypt,32745.15,0.0,64.0,Égypte
+2020,826,United Kingdom,5510320.5,0.14,25.0,Royaume-Uni
+2020,842,USA,248554361.0,6.3,5.0,États-Unis
+2020,858,Uruguay,3073022.0,0.08,30.0,Uruguay
+2020,894,Zambia,818909.22,0.02,39.0,Zambia
+2021,31,Azerbaijan,34746.2,0.0,62.0,Azerbaijan
+2021,32,Argentina,29557748.16,0.62,16.0,Argentine
+2021,36,Australia,10637426.29,0.22,22.0,Australie
+2021,40,Austria,10264940.46,0.22,23.0,Autriche
+2021,48,Bahrain,543.11,0.0,79.0,Bahreïn
+2021,51,Armenia,275.91,0.0,81.0,Armenia
+2021,56,Belgium,31405324.43,0.66,15.0,Belgique
+2021,70,Bosnia Herzegovina,524421.36,0.01,41.0,Bosnia Herzegovina
+2021,72,Botswana,29.69,0.0,86.0,Botswana
+2021,76,Brazil,2980.0,0.0,74.0,Brésil
+2021,100,Bulgaria,32617.5,0.0,63.0,Bulgarie
+2021,112,Belarus,4898600.0,0.1,29.0,Biélorussie
+2021,124,Canada,152064191.97,3.2,9.0,Canada
+2021,152,Chile,577140108.54,12.14,3.0,Chili
+2021,156,China,504595.0,0.01,42.0,Chine
+2021,170,Colombia,2405337.61,0.05,32.0,Colombie
+2021,188,Costa Rica,40275.51,0.0,61.0,Costa Rica
+2021,191,Croatia,1737358.0,0.04,35.0,Croatie
+2021,203,Czechia,1621821.0,0.03,36.0,Tchéquie
+2021,208,Denmark,470358.64,0.01,43.0,Danemark
+2021,218,Ecuador,2355.0,0.0,76.0,Ecuador
+2021,233,Estonia,1783261.0,0.04,34.0,Estonie
+2021,246,Finland,653679.28,0.01,39.0,Finlande
+2021,251,France,45688924.77,0.96,12.0,France
+2021,268,Georgia,5670145.94,0.12,28.0,Géorgie
+2021,276,Germany,42291234.97,0.89,13.0,Allemagne
+2021,288,Ghana,21.45,0.0,87.0,Ghana
+2021,300,Greece,205148.67,0.0,48.0,Grèce
+2021,320,Guatemala,159789.0,0.0,52.0,Guatemala
+2021,328,Guyana,41.44,0.0,85.0,Guyana
+2021,344,"China, Hong Kong SAR",125242745.07,2.63,11.0,Hong Kong
+2021,348,Hungary,94457.0,0.0,57.0,Hongrie
+2021,352,Iceland,227.67,0.0,82.0,Iceland
+2021,360,Indonesia,173.98,0.0,83.0,Indonésie
+2021,364,Iran,49904.0,0.0,60.0,Iran
+2021,372,Ireland,133471.06,0.0,55.0,Irlande
+2021,380,Italy,26799541.19,0.56,19.0,Italie
+2021,392,Japan,22905.68,0.0,67.0,Japon
+2021,398,Kazakhstan,2736.93,0.0,75.0,Kazakhstan
+2021,404,Kenya,31497.64,0.0,65.0,Kenya
+2021,410,Rep. of Korea,158534.0,0.0,53.0,Corée du Sud
+2021,417,Kyrgyzstan,866.0,0.0,78.0,Kyrgyzstan
+2021,422,Lebanon,3768.0,0.0,73.0,Lebanon
+2021,428,Latvia,15271423.43,0.32,21.0,Lettonie
+2021,440,Lithuania,3465435.0,0.07,30.0,Lituanie
+2021,442,Luxembourg,161032.19,0.0,51.0,Luxembourg
+2021,458,Malaysia,65516.41,0.0,58.0,Malaisie
+2021,470,Malta,10143.18,0.0,70.0,Malta
+2021,478,Mauritania,172539.51,0.0,49.0,Mauritania
+2021,484,Mexico,246223680.0,5.18,7.0,Mexique
+2021,499,Montenegro,163742.06,0.0,50.0,Montenegro
+2021,504,Morocco,303528824.36,6.38,6.0,Maroc
+2021,512,Oman,214806.24,0.0,47.0,Oman
+2021,516,Namibia,144213.73,0.0,54.0,Namibie
+2021,528,Netherlands,561608179.32,11.81,4.0,Pays-Bas
+2021,533,Aruba,308.38,0.0,80.0,Aruba
+2021,554,New Zealand,27402559.66,0.58,18.0,Nouvelle-Zélande
+2021,579,Norway,32554.71,0.0,64.0,Norvège
+2021,586,Pakistan,10509.95,0.0,69.0,Pakistan
+2021,604,Peru,1201363475.71,25.26,1.0,Pérou
+2021,616,Poland,139970974.0,2.94,10.0,Pologne
+2021,620,Portugal,37492332.05,0.79,14.0,Portugal
+2021,642,Romania,18622071.96,0.39,20.0,Roumanie
+2021,643,Russian Federation,382379.29,0.01,44.0,Russie
+2021,682,Saudi Arabia,100743.2,0.0,56.0,Arabie saoudite
+2021,688,Serbia,28067517.0,0.59,17.0,Serbie
+2021,699,India,7350.5,0.0,71.0,Inde
+2021,702,Singapore,1172067.37,0.02,38.0,Singapour
+2021,703,Slovakia,558602.34,0.01,40.0,Slovaquie
+2021,704,Viet Nam,6936.95,0.0,72.0,Viêt Nam
+2021,705,Slovenia,288651.88,0.01,46.0,Slovénie
+2021,710,South Africa,152557230.02,3.21,8.0,Afrique du Sud
+2021,716,Zimbabwe,6299203.86,0.13,27.0,Zimbabwe
+2021,724,Spain,602736410.69,12.67,2.0,Espagne
+2021,752,Sweden,8958013.24,0.19,24.0,Suède
+2021,757,Switzerland,50366.07,0.0,59.0,Suisse
+2021,764,Thailand,30478.88,0.0,66.0,Thaïlande
+2021,784,United Arab Emirates,342667.59,0.01,45.0,Émirats arabes unis
+2021,792,Türkiye,1375064.0,0.03,37.0,Turquie
+2021,800,Uganda,76.13,0.0,84.0,Uganda
+2021,804,Ukraine,7011987.9,0.15,25.0,Ukraine
+2021,807,North Macedonia,1024.42,0.0,77.0,North Macedonia
+2021,818,Egypt,12566.75,0.0,68.0,Égypte
+2021,826,United Kingdom,6406837.56,0.13,26.0,Royaume-Uni
+2021,842,USA,306209940.0,6.44,5.0,États-Unis
+2021,858,Uruguay,1994493.0,0.04,33.0,Uruguay
+2021,894,Zambia,2494748.8,0.05,31.0,Zambia
+2022,31,Azerbaijan,270986.0,0.01,48.0,Azerbaijan
+2022,32,Argentina,12503142.98,0.27,21.0,Argentine
+2022,36,Australia,10783354.54,0.23,25.0,Australie
+2022,40,Austria,10834581.47,0.23,24.0,Autriche
+2022,48,Bahrain,22522.98,0.0,63.0,Bahreïn
+2022,51,Armenia,885.0,0.0,78.0,Armenia
+2022,56,Belgium,32967756.13,0.71,15.0,Belgique
+2022,70,Bosnia Herzegovina,95910.07,0.0,57.0,Bosnia Herzegovina
+2022,72,Botswana,1290.85,0.0,76.0,Botswana
+2022,76,Brazil,136124.0,0.0,52.0,Brésil
+2022,100,Bulgaria,164695.52,0.0,51.0,Bulgarie
+2022,120,Cameroon,387.42,0.0,80.0,Cameroon
+2022,124,Canada,188973005.8,4.08,8.0,Canada
+2022,152,Chile,424298642.75,9.17,4.0,Chili
+2022,156,China,806259.0,0.02,41.0,Chine
+2022,170,Colombia,2168641.91,0.05,31.0,Colombie
+2022,188,Costa Rica,126019.2,0.0,54.0,Costa Rica
+2022,191,Croatia,1392076.0,0.03,36.0,Croatie
+2022,203,Czechia,1435552.0,0.03,35.0,Tchéquie
+2022,208,Denmark,961714.8,0.02,40.0,Danemark
+2022,218,Ecuador,1242008.2,0.03,38.0,Ecuador
+2022,231,Ethiopia,8876.07,0.0,70.0,Ethiopia
+2022,233,Estonia,993064.86,0.02,39.0,Estonie
+2022,246,Finland,1842889.86,0.04,33.0,Finlande
+2022,251,France,38787999.38,0.84,14.0,France
+2022,268,Georgia,8519555.2,0.18,28.0,Géorgie
+2022,276,Germany,52312644.2,1.13,12.0,Allemagne
+2022,288,Ghana,81.27,0.0,84.0,Ghana
+2022,300,Greece,324027.28,0.01,47.0,Grèce
+2022,320,Guatemala,330085.0,0.01,46.0,Guatemala
+2022,344,"China, Hong Kong SAR",112647768.28,2.43,11.0,Hong Kong
+2022,348,Hungary,11812.0,0.0,67.0,Hongrie
+2022,352,Iceland,15609.16,0.0,65.0,Iceland
+2022,360,Indonesia,6.0,0.0,85.0,Indonésie
+2022,364,Iran,7046.0,0.0,71.0,Iran
+2022,372,Ireland,643435.88,0.01,43.0,Irlande
+2022,380,Italy,22037645.72,0.48,19.0,Italie
+2022,392,Japan,71750.06,0.0,59.0,Japon
+2022,398,Kazakhstan,11760.1,0.0,68.0,Kazakhstan
+2022,400,Jordan,6109.13,0.0,73.0,Jordan
+2022,404,Kenya,224356.84,0.0,49.0,Kenya
+2022,410,Rep. of Korea,111713.0,0.0,56.0,Corée du Sud
+2022,422,Lebanon,285.0,0.0,82.0,Lebanon
+2022,428,Latvia,10695117.82,0.23,26.0,Lettonie
+2022,440,Lithuania,8966137.0,0.19,27.0,Lituanie
+2022,442,Luxembourg,120275.16,0.0,55.0,Luxembourg
+2022,458,Malaysia,73332.06,0.0,58.0,Malaisie
+2022,470,Malta,10531.54,0.0,69.0,Malta
+2022,484,Mexico,247519657.0,5.35,7.0,Mexique
+2022,496,Mongolia,5000.0,0.0,74.0,Mongolia
+2022,499,Montenegro,130001.03,0.0,53.0,Montenegro
+2022,504,Morocco,289890286.42,6.26,6.0,Maroc
+2022,512,Oman,50145.64,0.0,62.0,Oman
+2022,516,Namibia,189042.42,0.0,50.0,Namibie
+2022,528,Netherlands,542311488.43,11.72,2.0,Pays-Bas
+2022,533,Aruba,307.82,0.0,81.0,Aruba
+2022,554,New Zealand,22995925.54,0.5,17.0,Nouvelle-Zélande
+2022,586,Pakistan,17169.81,0.0,64.0,Pakistan
+2022,604,Peru,1350974725.83,29.19,1.0,Pérou
+2022,616,Poland,130395752.0,2.82,10.0,Pologne
+2022,620,Portugal,41308191.1,0.89,13.0,Portugal
+2022,642,Romania,22573214.21,0.49,18.0,Roumanie
+2022,646,Rwanda,230.75,0.0,83.0,Rwanda
+2022,688,Serbia,28290390.0,0.61,16.0,Serbie
+2022,699,India,6453.17,0.0,72.0,Inde
+2022,702,Singapore,2034348.16,0.04,32.0,Singapour
+2022,703,Slovakia,1546353.47,0.03,34.0,Slovaquie
+2022,705,Slovenia,352117.52,0.01,45.0,Slovénie
+2022,710,South Africa,150233648.64,3.25,9.0,Afrique du Sud
+2022,716,Zimbabwe,11668158.84,0.25,22.0,Zimbabwe
+2022,724,Spain,493447406.45,10.66,3.0,Espagne
+2022,752,Sweden,13042981.85,0.28,20.0,Suède
+2022,757,Switzerland,12846.88,0.0,66.0,Suisse
+2022,764,Thailand,52520.99,0.0,61.0,Thaïlande
+2022,784,United Arab Emirates,789895.97,0.02,42.0,Émirats arabes unis
+2022,788,Tunisia,702.2,0.0,79.0,Tunisia
+2022,792,Türkiye,1335593.0,0.03,37.0,Turquie
+2022,804,Ukraine,11574694.26,0.25,23.0,Ukraine
+2022,807,North Macedonia,1396.61,0.0,75.0,North Macedonia
+2022,818,Egypt,1000.0,0.0,77.0,Égypte
+2022,826,United Kingdom,6412066.78,0.14,29.0,Royaume-Uni
+2022,842,USA,307592863.0,6.65,5.0,États-Unis
+2022,858,Uruguay,604058.0,0.01,44.0,Uruguay
+2022,860,Uzbekistan,55485.0,0.0,60.0,Uzbekistan
+2022,894,Zambia,3189561.58,0.07,30.0,Zambia
+2023,31,Azerbaijan,461680.0,0.01,47.0,Azerbaijan
+2023,32,Argentina,18997815.91,0.37,20.0,Argentine
+2023,36,Australia,17658742.2,0.35,22.0,Australie
+2023,40,Austria,13152792.62,0.26,24.0,Autriche
+2023,48,Bahrain,555.59,0.0,81.0,Bahreïn
+2023,51,Armenia,1707.69,0.0,74.0,Armenia
+2023,56,Belgium,33146336.86,0.65,16.0,Belgique
+2023,70,Bosnia Herzegovina,119742.04,0.0,56.0,Bosnia Herzegovina
+2023,72,Botswana,89.6,0.0,83.0,Botswana
+2023,76,Brazil,39099.0,0.0,61.0,Brésil
+2023,100,Bulgaria,420938.66,0.01,48.0,Bulgarie
+2023,124,Canada,192212749.24,3.77,8.0,Canada
+2023,152,Chile,397469507.92,7.79,4.0,Chili
+2023,156,China,8887229.0,0.17,26.0,Chine
+2023,170,Colombia,1775590.22,0.03,34.0,Colombie
+2023,188,Costa Rica,168043.4,0.0,52.0,Costa Rica
+2023,191,Croatia,1767702.0,0.03,35.0,Croatie
+2023,203,Czechia,1358215.0,0.03,37.0,Tchéquie
+2023,208,Denmark,1291170.19,0.03,38.0,Danemark
+2023,218,Ecuador,735784.3,0.01,41.0,Ecuador
+2023,222,El Salvador,2670.0,0.0,73.0,El Salvador
+2023,231,Ethiopia,29542.1,0.0,63.0,Ethiopia
+2023,233,Estonia,559008.81,0.01,44.0,Estonie
+2023,246,Finland,1199038.24,0.02,39.0,Finlande
+2023,251,France,54827681.25,1.07,13.0,France
+2023,268,Georgia,21228141.48,0.42,19.0,Géorgie
+2023,276,Germany,61252776.81,1.2,12.0,Allemagne
+2023,300,Greece,498997.9,0.01,46.0,Grèce
+2023,320,Guatemala,639135.0,0.01,43.0,Guatemala
+2023,344,"China, Hong Kong SAR",65484031.6,1.28,11.0,Hong Kong
+2023,348,Hungary,14299.4,0.0,65.0,Hongrie
+2023,352,Iceland,88435.69,0.0,58.0,Iceland
+2023,360,Indonesia,33.0,0.0,84.0,Indonésie
+2023,364,Iran,1669.0,0.0,76.0,Iran
+2023,372,Ireland,1661648.2,0.03,36.0,Irlande
+2023,380,Italy,26127171.59,0.51,18.0,Italie
+2023,392,Japan,53342.5,0.0,60.0,Japon
+2023,398,Kazakhstan,16069.15,0.0,64.0,Kazakhstan
+2023,404,Kenya,38137.59,0.0,62.0,Kenya
+2023,410,Rep. of Korea,149372.0,0.0,55.0,Corée du Sud
+2023,422,Lebanon,3368.0,0.0,71.0,Lebanon
+2023,428,Latvia,6933472.84,0.14,29.0,Lettonie
+2023,440,Lithuania,5864666.0,0.11,30.0,Lituanie
+2023,442,Luxembourg,151368.35,0.0,54.0,Luxembourg
+2023,458,Malaysia,151523.36,0.0,53.0,Malaisie
+2023,470,Malta,3851.48,0.0,70.0,Malta
+2023,484,Mexico,297498737.0,5.83,7.0,Mexique
+2023,499,Montenegro,12633.16,0.0,66.0,Montenegro
+2023,504,Morocco,316740530.56,6.21,5.0,Maroc
+2023,516,Namibia,773.71,0.0,79.0,Namibie
+2023,528,Netherlands,539720843.46,10.58,2.0,Pays-Bas
+2023,533,Aruba,1703.35,0.0,75.0,Aruba
+2023,554,New Zealand,18815668.35,0.37,21.0,Nouvelle-Zélande
+2023,579,Norway,7747.64,0.0,68.0,Norvège
+2023,586,Pakistan,174517.58,0.0,51.0,Pakistan
+2023,604,Peru,1668615456.87,32.7,1.0,Pérou
+2023,616,Poland,172314344.0,3.38,9.0,Pologne
+2023,620,Portugal,48366007.14,0.95,14.0,Portugal
+2023,642,Romania,28114966.42,0.55,17.0,Roumanie
+2023,682,Saudi Arabia,10613.33,0.0,67.0,Arabie saoudite
+2023,686,Senegal,2730.44,0.0,72.0,Senegal
+2023,688,Serbia,36449211.0,0.71,15.0,Serbie
+2023,699,India,338989.54,0.01,49.0,Inde
+2023,702,Singapore,2608948.57,0.05,33.0,Singapour
+2023,703,Slovakia,660662.7,0.01,42.0,Slovaquie
+2023,704,Viet Nam,6470.0,0.0,69.0,Viêt Nam
+2023,705,Slovenia,234615.63,0.0,50.0,Slovénie
+2023,710,South Africa,167230463.6,3.28,10.0,Afrique du Sud
+2023,716,Zimbabwe,7774863.61,0.15,28.0,Zimbabwe
+2023,724,Spain,509093883.47,9.98,3.0,Espagne
+2023,752,Sweden,10619253.75,0.21,25.0,Suède
+2023,757,Switzerland,511767.84,0.01,45.0,Suisse
+2023,764,Thailand,86288.0,0.0,59.0,Thaïlande
+2023,780,Trinidad and Tobago,204.73,0.0,82.0,Trinidad and Tobago
+2023,784,United Arab Emirates,3311081.62,0.06,31.0,Émirats arabes unis
+2023,788,Tunisia,94031.24,0.0,57.0,Tunisia
+2023,792,Türkiye,2745042.0,0.05,32.0,Turquie
+2023,800,Uganda,1261.47,0.0,77.0,Uganda
+2023,804,Ukraine,16923748.3,0.33,23.0,Ukraine
+2023,807,North Macedonia,863.74,0.0,78.0,North Macedonia
+2023,818,Egypt,605.0,0.0,80.0,Égypte
+2023,826,United Kingdom,8000959.18,0.16,27.0,Royaume-Uni
+2023,842,USA,307461129.0,6.03,6.0,États-Unis
+2023,858,Uruguay,1088350.0,0.02,40.0,Uruguay
+2024,24,Angola,39.0,0.0,82.0,Angola
+2024,31,Azerbaijan,168805.92,0.0,59.0,Azerbaijan
+2024,32,Argentina,18518611.18,0.29,23.0,Argentine
+2024,36,Australia,17433398.11,0.27,24.0,Australie
+2024,40,Austria,11982928.0,0.19,25.0,Autriche
+2024,48,Bahrain,295.53,0.0,77.0,Bahreïn
+2024,51,Armenia,19767.48,0.0,70.0,Armenia
+2024,56,Belgium,41688013.63,0.65,15.0,Belgique
+2024,70,Bosnia Herzegovina,76695.46,0.0,66.0,Bosnia Herzegovina
+2024,72,Botswana,89.58,0.0,80.0,Botswana
+2024,76,Brazil,141270.0,0.0,60.0,Brésil
+2024,100,Bulgaria,428072.33,0.01,49.0,Bulgarie
+2024,124,Canada,211374286.59,3.29,8.0,Canada
+2024,152,Chile,467692119.71,7.27,4.0,Chili
+2024,156,China,23142031.0,0.36,22.0,Chine
+2024,170,Colombia,3285114.58,0.05,33.0,Colombie
+2024,188,Costa Rica,236390.04,0.0,54.0,Costa Rica
+2024,191,Croatia,1884964.0,0.03,38.0,Croatie
+2024,203,Czechia,1429989.0,0.02,39.0,Tchéquie
+2024,208,Denmark,1275626.32,0.02,41.0,Danemark
+2024,218,Ecuador,3924092.0,0.06,31.0,Ecuador
+2024,233,Estonia,2154289.31,0.03,37.0,Estonie
+2024,242,Fiji,779.0,0.0,75.0,Fiji
+2024,246,Finland,3877021.19,0.06,32.0,Finlande
+2024,251,France,87266708.11,1.36,13.0,France
+2024,268,Georgia,28205986.45,0.44,19.0,Géorgie
+2024,276,Germany,91675667.67,1.43,12.0,Allemagne
+2024,300,Greece,450679.41,0.01,47.0,Grèce
+2024,320,Guatemala,939213.0,0.01,43.0,Guatemala
+2024,344,"China, Hong Kong SAR",205004482.56,3.19,10.0,Hong Kong
+2024,348,Hungary,214523.34,0.0,56.0,Hongrie
+2024,352,Iceland,12191.58,0.0,72.0,Iceland
+2024,360,Indonesia,59.95,0.0,81.0,Indonésie
+2024,372,Ireland,2361458.67,0.04,36.0,Irlande
+2024,380,Italy,26447436.06,0.41,21.0,Italie
+2024,392,Japan,78055.68,0.0,65.0,Japon
+2024,398,Kazakhstan,41192.23,0.0,68.0,Kazakhstan
+2024,404,Kenya,443641.62,0.01,48.0,Kenya
+2024,410,Rep. of Korea,120693.0,0.0,63.0,Corée du Sud
+2024,428,Latvia,6295421.33,0.1,28.0,Lettonie
+2024,440,Lithuania,2963215.0,0.05,34.0,Lituanie
+2024,442,Luxembourg,196075.85,0.0,57.0,Luxembourg
+2024,458,Malaysia,194558.51,0.0,58.0,Malaisie
+2024,470,Malta,430.79,0.0,76.0,Malta
+2024,484,Mexico,273795498.0,4.26,7.0,Mexique
+2024,490,"Other Asia, nes",1744.52,0.0,74.0,Taïwan
+2024,499,Montenegro,6977.74,0.0,73.0,Montenegro
+2024,504,Morocco,426822958.47,6.64,5.0,Maroc
+2024,512,Oman,47334.2,0.0,67.0,Oman
+2024,516,Namibia,2872813.78,0.04,35.0,Namibie
+2024,528,Netherlands,703222545.9,10.94,2.0,Pays-Bas
+2024,554,New Zealand,29043751.95,0.45,18.0,Nouvelle-Zélande
+2024,579,Norway,107975.43,0.0,64.0,Norvège
+2024,586,Pakistan,328674.01,0.01,53.0,Pakistan
+2024,604,Peru,2211931438.12,34.41,1.0,Pérou
+2024,616,Poland,205371320.0,3.19,9.0,Pologne
+2024,620,Portugal,52732539.51,0.82,14.0,Portugal
+2024,642,Romania,35001772.37,0.54,16.0,Roumanie
+2024,682,Saudi Arabia,126410.93,0.0,62.0,Arabie saoudite
+2024,686,Senegal,17043.86,0.0,71.0,Senegal
+2024,688,Serbia,32401448.0,0.5,17.0,Serbie
+2024,699,India,1249334.42,0.02,42.0,Inde
+2024,702,Singapore,5699833.11,0.09,29.0,Singapour
+2024,703,Slovakia,764328.37,0.01,45.0,Slovaquie
+2024,705,Slovenia,405464.23,0.01,50.0,Slovénie
+2024,710,South Africa,154406989.84,2.4,11.0,Afrique du Sud
+2024,716,Zimbabwe,11668199.68,0.18,27.0,Zimbabwe
+2024,724,Spain,577226285.12,8.98,3.0,Espagne
+2024,752,Sweden,1372776.08,0.02,40.0,Suède
+2024,757,Switzerland,401766.29,0.01,51.0,Suisse
+2024,764,Thailand,132324.02,0.0,61.0,Thaïlande
+2024,788,Tunisia,401257.93,0.01,52.0,Tunisia
+2024,792,Türkiye,3969898.0,0.06,30.0,Turquie
+2024,800,Uganda,14.85,0.0,83.0,Uganda
+2024,804,Ukraine,27858850.85,0.43,20.0,Ukraine
+2024,807,North Macedonia,277.45,0.0,78.0,North Macedonia
+2024,818,Egypt,22503.0,0.0,69.0,Égypte
+2024,826,United Kingdom,11943697.78,0.19,26.0,Royaume-Uni
+2024,834,United Rep. of Tanzania,99.5,0.0,79.0,United Rep. of Tanzania
+2024,842,USA,392066286.0,6.1,6.0,États-Unis
+2024,858,Uruguay,845606.0,0.01,44.0,Uruguay
+2024,860,Uzbekistan,649290.0,0.01,46.0,Uzbekistan
+2024,894,Zambia,221429.61,0.0,55.0,Zambia
+2025,31,Azerbaijan,1210286.85,0.02,44.0,Azerbaijan
+2025,32,Argentina,16128745.91,0.22,22.0,Argentine
+2025,36,Australia,11209848.95,0.15,26.0,Australie
+2025,40,Austria,9676871.64,0.13,27.0,Autriche
+2025,56,Belgium,33043179.43,0.45,20.0,Belgique
+2025,70,Bosnia Herzegovina,86139.82,0.0,65.0,Bosnia Herzegovina
+2025,76,Brazil,107664.0,0.0,60.0,Brésil
+2025,100,Bulgaria,104789.31,0.0,62.0,Bulgarie
+2025,124,Canada,210396333.3,2.88,8.0,Canada
+2025,144,Sri Lanka,2672.44,0.0,71.0,Sri Lanka
+2025,152,Chile,497401240.08,6.81,5.0,Chili
+2025,156,China,50796699.0,0.7,15.0,Chine
+2025,170,Colombia,3125858.58,0.04,36.0,Colombie
+2025,188,Costa Rica,305151.14,0.0,53.0,Costa Rica
+2025,191,Croatia,3273545.0,0.04,35.0,Croatie
+2025,203,Czechia,1128812.0,0.02,45.0,Tchéquie
+2025,208,Denmark,2350412.6,0.03,39.0,Danemark
+2025,218,Ecuador,3936893.71,0.05,32.0,Ecuador
+2025,233,Estonia,2809829.64,0.04,37.0,Estonie
+2025,246,Finland,13162583.82,0.18,25.0,Finlande
+2025,251,France,95997469.27,1.32,12.0,France
+2025,268,Georgia,46414577.04,0.64,16.0,Géorgie
+2025,276,Germany,116623298.06,1.6,11.0,Allemagne
+2025,300,Greece,452982.16,0.01,51.0,Grèce
+2025,320,Guatemala,1017208.0,0.01,47.0,Guatemala
+2025,344,"China, Hong Kong SAR",72260805.84,0.99,13.0,Hong Kong
+2025,348,Hungary,728538.55,0.01,49.0,Hongrie
+2025,352,Iceland,41729.49,0.0,67.0,Iceland
+2025,372,Ireland,2071677.91,0.03,40.0,Irlande
+2025,380,Italy,29424116.05,0.4,21.0,Italie
+2025,392,Japan,145834.27,0.0,58.0,Japon
+2025,398,Kazakhstan,26189.57,0.0,68.0,Kazakhstan
+2025,404,Kenya,941861.7,0.01,48.0,Kenya
+2025,410,Rep. of Korea,100109.0,0.0,63.0,Corée du Sud
+2025,428,Latvia,9437584.84,0.13,28.0,Lettonie
+2025,440,Lithuania,8695907.0,0.12,30.0,Lituanie
+2025,442,Luxembourg,185292.85,0.0,57.0,Luxembourg
+2025,458,Malaysia,1102571.05,0.02,46.0,Malaisie
+2025,484,Mexico,325484807.0,4.46,7.0,Mexique
+2025,498,Rep. of Moldova,14862.0,0.0,69.0,Rep. of Moldova
+2025,504,Morocco,548356481.41,7.51,4.0,Maroc
+2025,512,Oman,98052.02,0.0,64.0,Oman
+2025,516,Namibia,3812473.68,0.05,33.0,Namibie
+2025,528,Netherlands,951860005.47,13.04,2.0,Pays-Bas
+2025,554,New Zealand,33494738.48,0.46,19.0,Nouvelle-Zélande
+2025,579,Norway,216517.24,0.0,55.0,Norvège
+2025,586,Pakistan,363393.4,0.0,52.0,Pakistan
+2025,604,Peru,2455287116.43,33.63,1.0,Pérou
+2025,616,Poland,194782970.0,2.67,9.0,Pologne
+2025,620,Portugal,63955516.83,0.88,14.0,Portugal
+2025,642,Romania,38484327.02,0.53,18.0,Roumanie
+2025,646,Rwanda,124.23,0.0,73.0,Rwanda
+2025,682,Saudi Arabia,190412.27,0.0,56.0,Arabie saoudite
+2025,686,Senegal,118024.42,0.0,59.0,Senegal
+2025,688,Serbia,45766249.0,0.63,17.0,Serbie
+2025,699,India,580869.94,0.01,50.0,Inde
+2025,702,Singapore,9362992.57,0.13,29.0,Singapour
+2025,703,Slovakia,1582696.45,0.02,42.0,Slovaquie
+2025,705,Slovenia,1818004.53,0.02,41.0,Slovénie
+2025,710,South Africa,175766095.5,2.41,10.0,Afrique du Sud
+2025,716,Zimbabwe,13693611.29,0.19,24.0,Zimbabwe
+2025,724,Spain,757496497.72,10.38,3.0,Espagne
+2025,752,Sweden,3282438.96,0.04,34.0,Suède
+2025,757,Switzerland,292034.44,0.0,54.0,Suisse
+2025,764,Thailand,107503.26,0.0,61.0,Thaïlande
+2025,780,Trinidad and Tobago,207.29,0.0,72.0,Trinidad and Tobago
+2025,792,Türkiye,4147238.0,0.06,31.0,Turquie
+2025,800,Uganda,104.0,0.0,74.0,Uganda
+2025,818,Egypt,4200.0,0.0,70.0,Égypte
+2025,826,United Kingdom,15630710.15,0.21,23.0,Royaume-Uni
+2025,842,USA,404160573.0,5.54,6.0,États-Unis
+2025,858,Uruguay,1211746.0,0.02,43.0,Uruguay
+2025,860,Uzbekistan,2491042.0,0.03,38.0,Uzbekistan
+2025,894,Zambia,61117.23,0.0,66.0,Zambia

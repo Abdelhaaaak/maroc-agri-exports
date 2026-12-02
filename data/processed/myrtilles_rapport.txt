@@ -1,0 +1,23 @@
+Année de référence : 2025 (croissance mesurée 2020–2025)
+Pays importateurs déclarants en 2025 : 114
+Données miroir 2025 : 78 pays non déclarants reconstitués, 32 déclarations incomplètes complétées
+Marchés retenus (imports ≥ 10 M$) : 45
+Alertes : 9 petites bases (croissance plafonnée à 40 % dans le score), 1 prix atypiques (< 5 $/kg)
+
+Top 10 des opportunités (hors marchés établis) :
+        pays                  statut  score  imports_musd  tcam_pct  prix_usd_kg  part_maroc_pct                     alertes
+Corée du Sud Opportunité prioritaire   73.1          84.8      25.7         10.5             0.0                            
+      Taïwan  Opportunité secondaire   65.8          65.2      30.8          8.0             0.0              données miroir
+     Croatie Opportunité prioritaire   64.7          22.5      50.7          8.8             0.0                 petite base
+      Israël  Opportunité secondaire   63.3          43.5      55.0          6.9             0.0                 petite base
+    Bulgarie Opportunité prioritaire   62.2          18.8      47.5          8.8             0.0 petite base, données miroir
+      Suisse  Opportunité secondaire   62.0         122.3      15.3         10.9             0.3                            
+        Inde Opportunité prioritaire   60.9          21.7      81.6          8.2             0.0                 petite base
+      Italie  Opportunité secondaire   60.4         160.6      29.6          7.9             1.8                            
+   Thaïlande Opportunité prioritaire   59.1          25.4      34.2         11.4             1.5                            
+     Pologne  Opportunité secondaire   58.2         291.8      26.0          7.7             3.4                            
+
+Maroc exportateur mondial : rang 4 en 2025 (7.5 % du marché), contre rang 9 en 2015
+[INTERNE] Destinations AGV absentes de la matrice (nom différent ou marché < 10 M$) : ['Koweït']
+
+[INTERNE] Version AGV écrite dans data/interne/ (7 pays déjà servis)

@@ -1,0 +1,46 @@
+pays,reporterDesc,statut,score,imports_musd,tcam_pct,prix_usd_kg,exports_maroc_musd,part_maroc_pct,source_donnees,alertes
+Corée du Sud,Rep. of Korea,Opportunité prioritaire,73.1,84.77,25.69,10.46,0.0,0.0,déclaré,
+Taïwan,"Other Asia, nes",Opportunité secondaire,65.8,65.18,30.79,8.0,0.0,0.0,miroir,données miroir
+Croatie,Croatia,Opportunité prioritaire,64.7,22.47,50.72,8.85,0.0,0.0,déclaré,petite base
+Israël,Israel,Opportunité secondaire,63.3,43.54,55.03,6.95,0.0,0.0,déclaré,petite base
+Bulgarie,Bulgaria,Opportunité prioritaire,62.2,18.8,47.52,8.79,0.0,0.0,miroir (déclaration incomplète),"petite base, données miroir"
+Suisse,Switzerland,Opportunité secondaire,62.0,122.3,15.29,10.94,0.4,0.33,déclaré,
+Russie,Russian Federation,Marché établi du Maroc,60.9,162.22,22.58,9.08,20.16,12.43,miroir,données miroir
+Inde,India,Opportunité prioritaire,60.9,21.74,81.58,8.16,0.0,0.0,déclaré,petite base
+Italie,Italy,Opportunité secondaire,60.4,160.56,29.59,7.9,2.9,1.81,déclaré,
+Thaïlande,Thailand,Opportunité prioritaire,59.1,25.44,34.22,11.45,0.38,1.48,déclaré,
+Pologne,Poland,Opportunité secondaire,58.2,291.77,26.05,7.73,10.02,3.43,déclaré,
+Chine,China,Moins prioritaire,57.8,401.28,16.84,7.77,0.31,0.08,déclaré,
+Turquie,Türkiye,Opportunité prioritaire,56.7,13.13,75.19,8.18,0.0,0.0,miroir (déclaration incomplète),"petite base, données miroir"
+Irlande,Ireland,Opportunité secondaire,56.2,59.39,16.07,8.01,0.0,0.0,miroir (déclaration incomplète),données miroir
+Malaisie,Malaysia,Opportunité secondaire,54.9,31.35,34.69,9.45,2.18,6.95,miroir (déclaration incomplète),données miroir
+Finlande,Finland,Opportunité secondaire,52.9,43.01,9.86,10.06,0.0,0.0,miroir (déclaration incomplète),données miroir
+Hongrie,Hungary,Opportunité secondaire,52.4,21.35,37.33,7.77,0.0,0.0,déclaré,petite base
+Danemark,Denmark,Opportunité secondaire,51.8,45.9,8.22,9.83,0.0,0.0,déclaré,
+Belgique,Belgium,Opportunité secondaire,51.1,99.27,11.17,9.7,5.76,5.81,déclaré,
+Tchéquie,Czechia,Moins prioritaire,50.9,53.85,19.32,6.93,0.0,0.0,déclaré,
+Singapour,Singapore,Opportunité secondaire,50.9,56.77,15.76,10.19,4.01,7.07,déclaré,
+Portugal,Portugal,Opportunité prioritaire,50.7,35.3,31.06,8.16,1.48,4.2,déclaré,
+Pays-Bas,Netherlands,Marché établi du Maroc,49.6,1279.81,17.39,6.84,136.08,10.63,miroir (déclaration incomplète),données miroir
+Roumanie,Romania,Opportunité secondaire,49.6,39.82,32.36,7.69,0.69,1.74,déclaré,
+France,France,Marché établi du Maroc,49.1,178.58,21.71,7.54,36.03,20.18,déclaré,
+Allemagne,Germany,Moins prioritaire,49.1,722.42,9.17,7.92,18.61,2.58,déclaré,
+Colombie,Colombia,Opportunité secondaire,48.7,14.02,191.6,6.88,0.0,0.0,déclaré,petite base
+États-Unis,USA,Moins prioritaire,48.4,2291.97,10.82,6.15,13.32,0.58,déclaré,
+Slovénie,Slovenia,Opportunité prioritaire,48.4,14.77,20.09,8.58,0.0,0.0,déclaré,
+Autriche,Austria,Moins prioritaire,48.0,93.3,12.52,7.85,1.15,1.23,déclaré,
+Arabie saoudite,Saudi Arabia,Marché établi du Maroc,47.8,28.77,46.99,8.04,9.17,31.89,miroir (déclaration incomplète),"petite base, données miroir"
+Brésil,Brazil,Opportunité secondaire,47.1,13.65,39.18,7.35,0.0,0.0,déclaré,petite base
+Slovaquie,Slovakia,Opportunité secondaire,46.4,29.55,22.19,6.9,0.0,0.0,déclaré,
+Norvège,Norway,Marché établi du Maroc,44.9,75.15,9.58,10.82,10.24,13.63,déclaré,
+Japon,Japan,Opportunité secondaire,44.9,26.09,2.41,12.74,0.0,0.0,déclaré,
+Australie,Australia,Opportunité secondaire,44.9,31.65,3.75,19.19,0.01,0.04,déclaré,
+Canada,Canada,Moins prioritaire,43.6,422.62,11.54,4.99,13.53,3.2,déclaré,prix atypique
+Lituanie,Lithuania,Marché établi du Maroc,43.6,42.56,21.52,7.97,4.63,10.87,miroir (déclaration incomplète),données miroir
+Émirats arabes unis,United Arab Emirates,Marché établi du Maroc,42.0,38.57,19.35,8.55,9.27,24.04,miroir,données miroir
+Hong Kong,"China, Hong Kong SAR",Opportunité secondaire,41.6,129.29,2.91,8.38,11.51,8.9,déclaré,
+Royaume-Uni,United Kingdom,Marché établi du Maroc,41.1,621.78,10.09,7.5,119.07,19.15,déclaré,
+Espagne,Spain,Marché établi du Maroc,40.9,390.99,16.83,6.18,113.7,29.08,déclaré,
+Suède,Sweden,Moins prioritaire,37.8,41.33,10.4,6.19,0.0,0.0,déclaré,
+Estonie,Estonia,Opportunité secondaire,32.9,18.39,1.05,8.46,0.0,0.0,miroir (déclaration incomplète),données miroir
+Lettonie,Latvia,Moins prioritaire,32.9,24.57,12.33,7.85,0.42,1.69,déclaré,

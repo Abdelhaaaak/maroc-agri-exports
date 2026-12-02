@@ -1,0 +1,30 @@
+# Données brutes lourdes (re-téléchargeables avec les scripts)
+data/raw/*
+!data/raw/.gitkeep
+
+# Données internes AGV : confidentielles, JAMAIS sur GitHub
+data/interne/
+
+# Clé API personnelle : NE JAMAIS la publier sur GitHub
+comtrade_key.txt
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Power BI (fichiers temporaires)
+*.pbix.bak
+~$*
+
+# Système
+.DS_Store
+Thumbs.db
+
+# S�curit� suppl�mentaire
+*INTERNE*
+*AGV*
+*.pptx
+SALES_*.pbix

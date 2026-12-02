@@ -1,0 +1,36 @@
+[Comtrade] lignes brutes : 4,675
+[Comtrade] années couvertes : 2010 – 2025 (16 ans)
+[Comtrade] contrôle somme des pays vs total World : écart max 0.00 %
+[Comtrade] -> exports_familles.csv : 128 lignes
+[Comtrade] principaux pays classés « Autres » (à ajouter dans ZONES si utile) :
+       - Areas, nes (7.1 M USD cumulés)
+       - Kazakhstan (3.0 M USD cumulés)
+       - Bangladesh (1.5 M USD cumulés)
+       - Brazil (1.1 M USD cumulés)
+       - Mongolia (0.8 M USD cumulés)
+       - Mauritius (0.5 M USD cumulés)
+       - Argentina (0.5 M USD cumulés)
+       - Australia (0.4 M USD cumulés)
+       - Bunkers (0.3 M USD cumulés)
+       - Other Asia, nes (0.3 M USD cumulés)
+[Comtrade] -> exports_pays.csv : 4,547 lignes
+
+[FAO] lignes brutes Maroc : 82,359
+[FAO] unités détectées : {'Export quantity': ['t'], 'Export value': ['1000 USD']}
+[FAO] 4 couples produit-année sans valeur :
+       - Framboises : [2010, 2011, 2012, 2013]
+[FAO] prix unitaires suspects (|z| > 3) : 0
+[FAO] -> exports_produits.csv : 180 lignes
+
+[Contrôle] tomates Comtrade vs FAOSTAT (2010–2024) : écart médian +0.0 %, max 23.9 %
+
+Exportations 2025 par famille (millions USD) :
+                                        famille  valeur_musd  prix_usd_par_tonne
+                                        Tomates      1378.07             1843.01
+Fruits rouges (fraises, myrtilles, framboises…)      1155.84             6546.38
+                                        Agrumes       524.75              893.83
+                      Poivrons & autres légumes       397.55             1329.10
+                  Haricots verts & légumineuses       301.43             2206.01
+                       Avocats, dattes, figues…       288.87             2920.06
+                             Melons & pastèques       253.98             1140.88
+                                  Huile d'olive        47.72             7549.05
